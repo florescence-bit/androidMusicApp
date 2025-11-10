@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Music Player</string>
+    <string name="now_playing">Now Playing</string>
+    <string name="song_title_placeholder">Song Title</string>
+    <string name="artist_name_placeholder">Artist Name</string>
+    <string name="time_placeholder">0:00</string>
+    <string name="permission_denied">Permission Denied. The app cannot function without this permission.</string>
+    <string name="shuffle_on">Shuffle On</string>
+    <string name="shuffle_off">Shuffle Off</string>
+    <string name="repeat_on">Repeat On</string>
+    <string name="repeat_off">Repeat Off</string>
+</resources>

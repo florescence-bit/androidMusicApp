@@ -1,0 +1,23 @@
+# Local files and directories
+.gradle/
+build/
+local.properties
+.idea/
+
+# Android Studio generated files
+*.iml
+.cxx/
+captures/
+
+# Build outputs
+/app/build/
+
+# Keystore files (NEVER commit these)
+*.jks
+*.keystore
+
+# Log files
+*.log
+
+# Other
+.DS_Store
